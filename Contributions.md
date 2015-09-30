@@ -1,9 +1,9 @@
 #Contributions
 
 ## Code
-Mike Bos
+- Mike Bos
 
 ## Tools
-https://crowdin.com/
-https://scan.coverity.com/
-https://travis-ci.org/
+- https://crowdin.com/
+- https://scan.coverity.com/
+- https://travis-ci.org/
