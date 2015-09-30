@@ -5,3 +5,5 @@ Mike Bos
 
 ## Tools
 https://crowdin.com/
+https://scan.coverity.com/
+https://travis-ci.org/
