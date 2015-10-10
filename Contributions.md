@@ -2,6 +2,7 @@
 
 ## Code
 - Mike Bos
+- DWU (Pull request #63)
 
 ## Tools
 - https://crowdin.com/
