@@ -3,6 +3,7 @@
 ## Code
 - Mike Bos
 - DWU (Pull request #63)
+- Slackerony (Pull request #64)
 
 ## Tools
 - https://crowdin.com/
