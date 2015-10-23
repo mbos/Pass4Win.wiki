@@ -9,3 +9,4 @@
 - https://crowdin.com/
 - https://bugsnag.com/
 - https://waffle.io/
+- https://gitter.im/
