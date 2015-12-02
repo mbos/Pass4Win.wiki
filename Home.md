@@ -3,4 +3,5 @@
 - [[Roadmap]]
 - [[Translation]]
 - [[Contributions ]]
+- [[FAQ]]
 
